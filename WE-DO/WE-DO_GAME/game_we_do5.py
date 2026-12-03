@@ -1,0 +1,35 @@
+'''
+
+This is the solution for the GAME - WE Do - 05 Problem  
+
+This program initializes the computer's position to 0. 
+This program also displays the setup and rolls details of both the players. 
+
+'''
+
+game_title = "Snakes and Ladders"
+
+print(game_title)
+print("Two players race to square 100") 
+
+first_player_name = input("Enter the First Player: ")
+second_player_name = input("Enter the Second Player: ") 
+
+print("First Player:", first_player_name)
+print("Second Player:", second_player_name)
+
+player_position = 0 
+
+player_die_value = int(input("Enter player die [1-6]: "))
+print("Player roll:", player_die_value) 
+
+computer_die_value = int(input("Enter computer die [1-6]: "))
+print("Computer roll:", computer_die_value) 
+
+computer_position = 0 
+
+print("\nSetup and rolls") 
+print("First Player:", first_player_name)
+print("Second Player:", second_player_name)
+print("Player roll:", player_die_value)
+print("Computer roll:", computer_die_value)
